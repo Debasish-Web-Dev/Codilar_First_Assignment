@@ -1,25 +1,27 @@
 // Select Element
 
-const menMenu = document.getElementById("menMenu");
-console.log(menMenu);
+const navItems = document.querySelectorAll(".nav_links ul li");
 
 const megaMenu = document.getElementById("megaMenu");
 
 let loaded = false;
 
-//Show Menu
 
-menMenu.addEventListener("mouseenter", () => {
+// Add hover event to every navbar item
 
-    megaMenu.style.display = "grid";
+navItems.forEach(item => {
 
-    if (loaded) {
+    item.addEventListener("mouseenter", () => {
 
-        return;
+        megaMenu.style.display = "grid";
 
-    }
+        if (!loaded) {
 
-    loadMenu();
+            loadMenu();
+
+        }
+
+    });
 
 });
 
@@ -33,7 +35,7 @@ document.addEventListener("mousemove", (e) => {
 
         &&
 
-        !menMenu.contains(e.target)
+        !e.target.closest(".nav_links")
 
     ) {
 

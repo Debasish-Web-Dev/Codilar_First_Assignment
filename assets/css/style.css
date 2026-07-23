@@ -203,7 +203,7 @@ header {
 
 .nav_container .right_icons .fa-magnifying-glass{
     position: absolute;
-    top: 55px;
+    top: 60px;
     right: 445px;
 }
 
@@ -578,13 +578,26 @@ header {
     .nav_container {
         width: 580px;
     }
+    .nav_container img{
+        width: 70px;
+        height: 30px;
+    }
+
+    .nav_container .bar_icon{
+        margin-right: 0%;
+    }
 
     .nav_container .nav_links {
-        margin-left: -250px;
+        margin-left: -50px;
     }
 
     .nav_container .right_icons input {
         display: none;
+    }
+
+    .nav_container .right_icons .fa-magnifying-glass{
+        top: 60px;
+        right: 185px;
     }
 
     .display_nav_container {
@@ -592,11 +605,11 @@ header {
     }
 
     .display_nav_container ul {
-        gap: 30px;
+        gap: 0px;
     }
 
     .display_nav_container ul li a{
-        font-size: 16px;
+        font-size: 18px;
     }
 
     .main_container {
@@ -609,7 +622,8 @@ header {
     }
 
     .main_content .collection_header h1 {
-        margin-left: 50px;
+        margin-left: 40px;
+        font-size: 20px;
     }
 
     .main_container .filter_heading {
@@ -624,6 +638,10 @@ header {
         width: 250px;
         height: 350px;
     } */
+
+    .filter_options .filter_tabs{
+        gap: 15px;
+    }
 }
 
 @media (max-width: 376px) {

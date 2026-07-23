@@ -199,10 +199,10 @@
     }
 
     .product_info h3{
-        font-size: 16px;
+        font-size: 20px;
     }
 
-    .new_price{
-        font-size: 16px;
+    .new_price, .old_price, .discount{
+        font-size: 20px;
     }
 }

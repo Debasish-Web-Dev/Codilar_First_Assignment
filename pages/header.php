@@ -111,12 +111,12 @@ else
             </div>
             <nav class="nav_links">
                 <ul>
-                    <li class="sale"><a href="">SALE</a></li>
-                    <li class="menMenu"><a href="">MEN</a></li>
-                    <li><a href="">WOMEN</a></li>
-                    <li><a href="">NEW ARRIVALS</a></li>
-                    <li><a href="">BLOG</a></li>
-                    <li><a href="">FEATURED COLLECTIONS</a></li>
+                    <li data-category="mens-shirts" class="sale"><a href="">SALE</a></li>
+                    <li data-category="mens-shirts"><a href="">MEN</a></li>
+                    <li data-category="womens-dresses"><a href="">WOMEN</a></li>
+                    <li data-category="tops"><a href="">NEW ARRIVALS</a></li>
+                    <li data-category="beauty"><a href="">BLOG</a></li>
+                    <li data-category="mens-shoes"><a href="">FEATURED COLLECTIONS</a></li>
                 </ul>
             </nav>
             <div class="right_icons">

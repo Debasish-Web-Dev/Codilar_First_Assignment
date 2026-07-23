@@ -36,7 +36,7 @@ session_start();
     <script src="./assets/js/script.js"></script>
     <!-- <script src="./assets/js/login.js"></script> -->
     <script src="./assets/js/login.js?v=<?php echo filemtime('./assets/js/login.js'); ?>"></script>
-    <!-- <script src="./assets/js/menu.js?v=<?php echo filemtime('./assets/js/menu.js'); ?>"></script> -->
+    <script src="./assets/js/menu.js?v=<?php echo filemtime('./assets/js/menu.js'); ?>"></script>
 
 </body>
 

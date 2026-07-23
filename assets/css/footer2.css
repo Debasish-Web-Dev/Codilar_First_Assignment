@@ -210,4 +210,11 @@
         width: 600px;
 
     }
+
+    .footer-column h3, .footer-column a, .footer-links a, .footer-links span{
+        font-size: 18px;
+    }
+    .social-icons i{
+        font-size: 20px;
+    }
 }
